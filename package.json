@@ -1,0 +1,25 @@
+{
+  "name": "hq-worker",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "cf-types": "wrangler types",
+    "build": "npm run cf-types && tsc --noEmit",
+    "deploy": "npm run build && wrangler deploy",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@cloudflare/sandbox": "^0.6.7",
+    "@opencode-ai/sdk": "^1.0.203"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20251223.0",
+    "@types/node": "^25.0.3",
+    "typescript": "^5.9.3",
+    "wrangler": "^4.56.0"
+  }
+}
